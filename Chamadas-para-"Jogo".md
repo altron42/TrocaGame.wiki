@@ -8,4 +8,4 @@
         "ano_lancamento":"2014", \
         "distribuidor":"EA Sports", \
         "produtor":"EA Sports" \
-    }' http://api.trocagame.tk/jogo/cadastra_jogo`
+    }' http://api.trocagame.tk/jogo/cadastra_jogo
