@@ -29,4 +29,4 @@ Por exemplo, para retornar o objeto de `Usuario` sob a chave `ACTIVE_USER` do ex
 
     Usuario usuario = LocalStorage.getInstance(this).getObject(LocalStorage.ACTIVE_USER, Usuario.class);
 
-Os outros métodos `get` disponiveis são: `getString()`, `getInt()`, `getLong()`, `getBoolean()` e `getDouble()`.
+Os outros métodos `get` disponiveis são: `getString()`, `getInt()`, `getLong()`, `getBoolean()` e `getDouble()`. Para esses métodos basta passar como parâmetro a chave estática que identifica o dado. Apenas o método `getObject(Chave, Classe)` tem dois parâmetros: a chave e a classe do objeto que vai ser retornado, como no exemplo acima.
