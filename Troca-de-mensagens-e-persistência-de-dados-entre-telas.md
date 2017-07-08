@@ -1,0 +1,22 @@
+A troca de mensagens entre as telas do aplicativo é feita usando a classe `LocalSorage` ao invés de usar os varios métodos `intent.putExtra()` e `intent.getExtra()` ou objetos `Bundle` com todos os dados extras.
+
+A vantagem de usar a classe `LocalStorage` é que ela gerencia a persistência de dados por meio de [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences.html). Assim os valores poderão ser acessados de qualquer tela/activity/fragment sem a necessidade de inseri-los nas chamadas dos intents antes.
+
+É possível adicionar várias tipos de dados extras para persistência. Por exemplo: `String`, `int`, `long`, `double`, e até mesmo objetos inteiros independente da classe. Através dos métodos `addToStorage()`, cada um aceitando dois parâmetros: o nome da chave e o valor do dado.
+
+Por exemplo, ao adicionar um nova dado para persistência, como um objeto da classe `Usuario` para guardar os atributos do usuário logado por todo o app, usa-se uma chave constante para identifiar os dados desse objeto.
+
+    public static final String ACTIVE_USER = "tk.trocagame.ACTIVE_USER";
+
+Essa constante é declarada dentro da própria classe `LocalStorage`. Adicione mais constantes para identificar cada dado que precisar ser salvo usando `LocalStorage`.
+
+## Exemplo de uso
+
+### Adicionar ao storage
+
+Adicionar um objeto da classe `Usuario` ao storage.
+
+    Usuario usuario = new Usuario();
+    LocalStorage.getInstance(this).addToStorage(LocalStorage.ACTIVE_USER, usuario);
+
+O método `getInstance(Context)` fornece ao contrutor de `LocalStorage` o contexto do app. 
