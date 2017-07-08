@@ -1,0 +1,1 @@
+curl -v -H "Content-Type: application/json" -X POST -'{"nome":"micael","login":"micaplus","senha":"mik7","descricao":"taradao","data_inscricao":"17-06-2017"}' http://api.trocagame.tk/usuario/cadastra_usuario
