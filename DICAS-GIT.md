@@ -1,5 +1,4 @@
-## Primeiro Faça o Clone do Repositório:
-#### (Passo 1) No terminal digite:
+#### (Passo 1) Primeiro Faça o Clone do Repositório, no terminal digite:
 
 `git clone https://github.com/altron42/TrocaGame.git`
 
