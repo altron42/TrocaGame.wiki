@@ -35,10 +35,10 @@ Os outros métodos `get` disponiveis são: `getString()`, `getInt()`, `getLong()
 
 Atenção quando for usar `LocalStorage` em fragment. Como observado, é preciso passar o contexto para o construtor de `LocalStorage`, feito por meio do método estático `getInstance()`. Em uma activity basta usar `this`.
 
-   LocalStorage.getInstance(this)
+    LocalStorage.getInstance(this)
 
 Em um fragment, para pegar o contexto é preciso usar o método 'getContext()` do layout do fragment. Então fica assim:
 
-   LocalStorage.getInstance(rootView.getContext())
+    LocalStorage.getInstance(rootView.getContext())
 
 Sendo que `rootView` é o view usado para inflar o layout do fragment.
