@@ -11,4 +11,4 @@ Depois Digite a senha, e seja Feliz
 
 ### Envia arquivo via SCP
 
-`scp -P 13022 site.tar.gz victor@200.129.187.50:/home/victor/`
+`scp -P 13022 "Arquivo" victor@200.129.187.50:/home/victor/`
