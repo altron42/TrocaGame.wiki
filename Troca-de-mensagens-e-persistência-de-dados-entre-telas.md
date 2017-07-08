@@ -30,3 +30,15 @@ Por exemplo, para retornar o objeto de `Usuario` sob a chave `ACTIVE_USER` do ex
     Usuario usuario = LocalStorage.getInstance(this).getObject(LocalStorage.ACTIVE_USER, Usuario.class);
 
 Os outros métodos `get` disponiveis são: `getString()`, `getInt()`, `getLong()`, `getBoolean()` e `getDouble()`. Para esses métodos basta passar como parâmetro a chave estática que identifica o dado. Apenas o método `getObject(Chave, Classe)` tem dois parâmetros: a chave e a classe do objeto que vai ser retornado, como no exemplo acima.
+
+## Contexto
+
+Atenção quando for usar `LocalStorage` em fragment. Como observado, é preciso passar o contexto para o construtor de `LocalStorage`, feito por meio do método estático `getInstance()`. Em uma activity basta usar `this`.
+
+   LocalStorage.getInstance(this)
+
+Em um fragment, para pegar o contexto é preciso usar o método 'getContext()` do layout do fragment. Então fica assim:
+
+   LocalStorage.getInstance(rootView.getContext())
+
+Sendo que `rootView` é o view usado para inflar o layout do fragment.
