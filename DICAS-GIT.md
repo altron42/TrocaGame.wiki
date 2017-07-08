@@ -4,7 +4,7 @@
 
 #### (Passo 2) Depois faça checkout no seu repositório:
 
-`git checkout victor`
+`git checkout victor` - Troque "victor' pelo nome do seu branch
 
 #### (Passo 3) Cada nova funcionalidade, faça um `commit`:
 
