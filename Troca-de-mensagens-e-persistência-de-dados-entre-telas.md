@@ -29,3 +29,4 @@ Por exemplo, para retornar o objeto de `Usuario` sob a chave `ACTIVE_USER` do ex
 
     Usuario usuario = LocalStorage.getInstance(this).getObject(LocalStorage.ACTIVE_USER, Usuario.class);
 
+Os outros métodos `get` disponiveis são: `getString()`, `getInt()`, `getLong()`, `getBoolean()` e `getDouble()`.
