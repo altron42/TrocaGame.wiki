@@ -19,4 +19,13 @@ Adicionar um objeto da classe `Usuario` ao storage.
     Usuario usuario = new Usuario();
     LocalStorage.getInstance(this).addToStorage(LocalStorage.ACTIVE_USER, usuario);
 
-O método `getInstance(Context)` fornece ao contrutor de `LocalStorage` o contexto do app. 
+O método `getInstance(Context)` fornece ao contrutor de `LocalStorage` o contexto do app. O método `addToStorage(Chave, Objeto)` recebe a constante `Chave` que identifica o dado para persistência. Neste exemplo o dado é um objeto de `Usuario`.
+
+### Pegar do storage
+
+Existem alguns metodos `get` em `LocalStorage`, cada metodo retorna um tipo de dado e recebe como parâmetro a constante da chave que identifica o dado.
+
+Por exemplo, para retornar o objeto de `Usuario` sob a chave `ACTIVE_USER` do exemplo anterior, usar o método `getObject`:
+
+    Usuario usuario = LocalStorage.getInstance(this).getObject(LocalStorage.ACTIVE_USER, Usuario.class);
+
