@@ -1,10 +1,15 @@
 ## Numeração dos Consoles
 
 `PS4 = 1;`  
+
 `PS3 = 2;`
+
 `XBOX360 = 3;`
+
 `XBOXONE = 4;`
+
 `WII = 5;`
+
 `SWITCH = 6;`
 
 ## BUSCA "TODOS" OS CONSOLES CADASTRADOS NO BANCO
