@@ -1,3 +1,12 @@
+## Numeração dos Consoles
+
+  ####  public static final int PS4 = 1;
+####    public static final int PS3 = 2;
+    ####public static final int XBOX360 = 3;
+####    public static final int XBOXONE = 4;
+    ####public static final int WII = 5;
+####    public static final int SWITCH = 6;
+
 ## BUSCA "TODOS" OS CONSOLES CADASTRADOS NO BANCO
 
  `curl -v -H "Content-Type: application/json" -X POST -d '{}' http://api.trocagame.tk/console/busca_all_console`
