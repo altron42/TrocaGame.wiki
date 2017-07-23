@@ -13,3 +13,16 @@ SELECT c.id,p.nome,p.imagem,c.id_jogo,c.id_console,c.data,c.mensagem
     JOIN Console con
         ON c.id_console = con.id;
 ```
+
+Vai retornoar alguma coisa mais ou menos assim
+
+```mysql
++----+-----------------+--------+---------+------------+------------+-----------------------+
+| id | nome            | imagem | id_jogo | id_console | data       | mensagem              |
++----+-----------------+--------+---------+------------+------------+-----------------------+
+|  1 | victor          |        |     180 |          3 | 22-07-2017 | Muito legal esse jogo |
+|  4 | Micael Pimentel |        |     180 |          3 | 22-07-2017 | Ja zerei duas vezes   |
++----+-----------------+--------+---------+------------+------------+-----------------------+
+2 rows in set (0.00 sec)
+
+```
