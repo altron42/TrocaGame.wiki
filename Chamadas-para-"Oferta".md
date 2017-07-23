@@ -1,0 +1,2 @@
+#### Cadastra uma OFERTA
+`curl -v -H "Content-Type: application/json" -X POST -d '{"id_jogo":"180","estado_jogo":"jogo tá interaço","ano_compra":"2015","id_dono":"76","data_cadastro_sistema":"2017"}' http://api.trocagame.tk/oferta/cadastra_oferta`
