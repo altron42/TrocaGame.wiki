@@ -3,6 +3,7 @@
 `mysqldump -h HOST -u USER -p NOME_DA_BASE > arquivo.sql`
 
 ### Query para retornoar todos os comentarios
+
 ```mysql
 SELECT c.id,p.nome AS nome_usuario,p.imagem AS foto_uri,c.id_jogo,c.id_console,c.data,c.mensagem
     FROM Comentario c
@@ -16,7 +17,7 @@ SELECT c.id,p.nome AS nome_usuario,p.imagem AS foto_uri,c.id_jogo,c.id_console,c
 
 Vai retornoar alguma coisa mais ou menos assim
 
-```mysql
+```
 +----+-----------------+----------+---------+------------+------------+-----------------------+
 | id | nome_usuario    | foto_uri | id_jogo | id_console | data       | mensagem              |
 +----+-----------------+----------+---------+------------+------------+-----------------------+
