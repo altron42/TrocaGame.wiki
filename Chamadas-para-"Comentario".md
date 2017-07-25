@@ -23,7 +23,7 @@ O banco de dados é requisito básico para o sistema Mantis. Utilizamos o banco 
 
 <br> No momento da realização desta tarefa, é necessário se atentar aos dados de acesso ao `database`, que serão necessários posteriormente.
 
-1.  Máquina de instalação.
+1.   Máquina de instalação.
 
 É necessário uma máquina, que será o servidor da aplicação. Utilizamos uma [instância EC2 na Amazon][ec2-amazon] para esta tarefa.
 
