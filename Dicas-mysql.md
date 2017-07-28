@@ -30,7 +30,15 @@ Vai retornoar alguma coisa mais ou menos assim
 ### Query para retornar todas ofertas
 
 ```mysql
-SELECT o.id, p.nome AS nome_usuario, p.imagem AS foto_uri, o.estado_jogo, o.ano_compra, o.data_cadastro_sistema 
+SELECT
+    o.id,
+    p.id AS id_dono,
+    p.nome AS nome_usuario,
+    p.imagem AS foto_uri,
+    o.id_jogo,
+    o.estado_jogo,
+    o.ano_compra,
+    o.data_cadastro_sistema 
     FROM Oferta o
     JOIN Pessoa p
         ON o.id_dono = p.id;
