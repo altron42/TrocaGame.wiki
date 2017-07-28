@@ -26,3 +26,10 @@ Vai retornoar alguma coisa mais ou menos assim
 +----+-----------------+----------+---------+------------+------------+-----------------------+
 2 rows in set (0.00 sec)
 ```
+
+```mysql
+SELECT o.id, p.nome AS nome_usuario, p.imagem AS foto_uri, o.estado_jogo, o.ano_compra, o.data_cadastro_sistema 
+    FROM Oferta o
+    JOIN Pessoa p
+        ON o.id_dono = p.id;
+```
